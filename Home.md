@@ -12,4 +12,4 @@ The individual boid consists of a simple mesh and mesh collider(I have yet to de
 ## Boid Movement
 A boid moves by inching forward in space with (currently) no care for gravity or tangibility. The boid is constantly producing a forward ray of approximately 10 units. If this ray hits something it begins the process of sending out wider rays in order to discover a clear path. The boid then rotates to this direction until the forward ray is clear again. 
 
-![ViewRay's]("https://github.com/Lucsarge/BoidSanctuary/blob/master/ViewRays.png") 
+![ViewRays](https://github.com/Lucsarge/BoidSanctuary/blob/master/ViewRays.png)
